@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Moonshadow",
+    "description": "Grants the Moonshadow magic ability: invisibility for player and armor at night, with reduced health for users.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/main.js",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" }
+      ]
+    }
+  ]
+}
